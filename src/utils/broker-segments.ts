@@ -15,8 +15,10 @@ export interface SegmentTable {
 }
 
 // `annual` holds the fiscal-year table from the 사업보고서 when the main table is an interim cumulative period.
+// `annualPrevious` holds earlier fiscal years disclosed under a different segment structure; it is shown as its own table, never aligned.
 interface Filing extends SegmentTable {
   annual?: SegmentTable;
+  annualPrevious?: SegmentTable;
 }
 
 export const segmentFilings: Partial<Record<string, Filing>> = filings;

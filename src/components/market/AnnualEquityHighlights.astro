@@ -22,6 +22,8 @@ interface Summary {
   eligibleCount: number;
   universeCount: number;
   priceMethod?: string;
+  priceBasis?: string;
+  priceDisclosure?: string;
   universeRule?: string;
   eligibleByMarket?: Record<string, number>;
   tradingDaySources?: string[];
@@ -85,6 +87,7 @@ const describeCheck = ({ exclusionReason, zeroVolumeDays, priceBreakDays }: Excl
           {(summary.membershipSourceUrls ?? []).slice(1).map((url, index) => <p><a href={url}>구성종목 출처 {index + 2}</a></p>)}
           {summary.universeRule && <p>{summary.universeRule}</p>}
           {summary.priceMethod && <p>{summary.priceMethod}</p>}
+          {summary.priceDisclosure && <p class="disclosure">{summary.priceDisclosure}</p>}
           {label === '한국' && krDisclosure && <p class="disclosure">{krDisclosure}</p>}
           {summary.tradingDaySources?.length && <p>경계 거래일 출처 · {summary.tradingDaySources.map((url, index, sources) => <><a href={url}>{sources.length === 1 ? '첫·마지막 거래일' : index === 0 ? '첫 거래일' : '마지막 거래일'}</a>{index < sources.length - 1 && ' · '}</>)}</p>}
           {summary.excludedSymbols?.length && <details>

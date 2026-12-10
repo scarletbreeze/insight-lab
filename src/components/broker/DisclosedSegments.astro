@@ -10,7 +10,8 @@ const Sub = heading === 'h2' ? 'h3' : 'h4';
 const filing = segmentFilings[brokerId];
 const brokerName = brokers.find(({ id }) => id === brokerId)?.name ?? brokerId;
 const tables: { table: SegmentTable; period: string; key: string }[] = filing
-  ? [{ table: filing, period: filing.period ?? '연간 결산', key: 'main' }, ...(filing.annual ? [{ table: filing.annual, period: filing.annual.period ?? '연간 결산', key: 'annual' }] : [])]
+  ? [{ table: filing, period: filing.period ?? '연간 결산', key: 'main' }, ...(filing.annual ? [{ table: filing.annual, period: filing.annual.period ?? '연간 결산', key: 'annual' }] : []),
+    ...(filing.annualPrevious ? [{ table: filing.annualPrevious, period: (filing.annualPrevious.period ?? '연간 결산') + ' · 이전 부문 체계', key: 'annual-previous' }] : [])]
   : [];
 const sorted = (table: SegmentTable) => {
   const latestIndex = table.years.length - 1;
@@ -21,11 +22,11 @@ const sorted = (table: SegmentTable) => {
 ---
 {filing && <section class="lab-block" id={'disclosed-segments-' + brokerId}>
   <Heading>공시 부문별 {filing.metric}</Heading>
-  <p>{filing.basis} · {filing.period ?? '연간 결산'}{filing.annual && <> · {filing.annual.period ?? '연간 결산'} 표를 따로 보입니다{note && <>. 기간과 지표가 다르므로 두 표의 금액을 서로 비교하지 않습니다</>}</>}{note && <> · 1조 원 이상은 조와 억으로 표시. 부문명과 연결 조정 항목은 공시 표기를 따릅니다.</>}</p>
+  <p>{filing.basis} · {filing.period ?? '연간 결산'}{filing.annual && <> · {filing.annual.period ?? '연간 결산'} 표를 따로 보입니다{note && <>. 기간과 지표가 다르므로 두 표의 금액을 서로 비교하지 않습니다</>}</>}{filing.annualPrevious && <> · 부문 체계가 달랐던 이전 연도는 별도 표로 두고 현재 부문과 맞추지 않습니다</>}{note && <> · 1조 원 이상은 조와 억으로 표시. 부문명과 연결 조정 항목은 공시 표기를 따릅니다.</>}</p>
   {tables.map(({ table, period, key }) => {
     const { latestIndex, segments, scale } = sorted(table);
     return <div class="segment-period" id={'disclosed-segments-' + brokerId + '-' + key}>
-      {filing.annual && <Sub>{period} · {table.metric}</Sub>}
+      {(filing.annual || filing.annualPrevious) && <Sub>{period} · {table.metric}</Sub>}
       <figure>
         <figcaption>{table.years[latestIndex]}년 {period} 부문별 {table.metric}</figcaption>
         <ul class="segments">{segments.map(({ name, amounts }) => <li>

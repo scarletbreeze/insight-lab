@@ -76,7 +76,7 @@ test('Independent VOC review reconciles year and topic agreement counts', () => 
 
 test('Broker segment amounts reconcile with disclosed consolidated totals', () => {
   type Table = { unit: string; metric: string; period?: string; years: number[]; total: number[]; sourceName: string; sourceUrl: string; segments: { name: string; amounts: number[] }[] };
-  type Disclosure = Table & { annual?: Table };
+  type Disclosure = Table & { annual?: Table; annualPrevious?: Table };
   const filings = readJson<Record<string, Disclosure>>('brokers/disclosed-segments.json');
   const check = (table: Table, label: string) => {
     assert.ok(['kind.krx.co.kr', 'dart.fss.or.kr'].includes(new URL(table.sourceUrl).hostname), label);
@@ -99,6 +99,13 @@ test('Broker segment amounts reconcile with disclosed consolidated totals', () =
       assert.equal(filing.annual.unit, filing.unit, id + ' annual unit matches the interim table');
       assert.ok(filing.annual.years.includes(2025), id + ' annual table covers FY2025');
       assert.equal(new URL(filing.annual.sourceUrl).hostname, 'dart.fss.or.kr', id + ' annual source');
+    }
+    if (filing.annualPrevious) {
+      check(filing.annualPrevious, id + ' annualPrevious');
+      assert.equal(filing.annualPrevious.period, '연간 결산', id + ' annualPrevious period');
+      assert.equal(filing.annualPrevious.unit, filing.unit, id + ' annualPrevious unit');
+      assert.ok(filing.annual, id + ' annualPrevious needs a current annual table');
+      assert.ok(Math.max(...filing.annualPrevious.years) <= Math.max(...filing.annual!.years), id + ' annualPrevious ends before the current table');
     }
   }
 });

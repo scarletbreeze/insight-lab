@@ -158,3 +158,75 @@ test('Stooq-based QQQ months from 2018-03 declare the total-return basis and map
   // Months before 2018-03 keep the dividend-excluded WIKI basis.
   assert.equal(monthly['2018-02'].US?.priceBasis, undefined);
 });
+
+test('Stooq-based QQQ annual results for 2022–2025 declare the total-return basis and track the January membership', () => {
+  type Equity = { symbol: string; name: string; returnPct: number; firstDate: string; lastDate: string; sourceUrl: string };
+  type Annual = { membership: string; membershipSourceUrl: string; membershipSourceUrls: string[]; universe: string; universeCount: number;
+    eligibleCount: number; exclusions: Record<string, number>; excludedSymbols: string[]; priceBasis?: string; priceMethod: string;
+    priceDisclosure?: string; corporateActionSources?: string[]; archiveTickers?: { symbol: string; archiveSymbol: string }[];
+    winner: Equity; loser: Equity; tenbaggers: Equity[] };
+  const annual = readJson<Record<string, { US?: Annual }>>('market/annual-equity-rankings.json');
+  const snapshot = readJson<{ asOf: string; members: { symbol: string }[] }>('market/qqq-holdings-2017-09.json');
+  const changes = readJson<{ date: string; remove: string[]; add: Record<string, unknown> }[]>('market/qqq-index-changes.json');
+  const membersOn = (firstTradingDay: string) => {
+    const members = new Set(snapshot.members.map(({ symbol }) => symbol));
+    for (const { date, remove, add } of changes) {
+      if (!(snapshot.asOf < date && date <= firstTradingDay)) continue;
+      for (const symbol of remove) members.delete(symbol);
+      for (const symbol of Object.keys(add)) members.add(symbol);
+    }
+    return members;
+  };
+  const expected: Record<string, { first: string; last: string; eligible: number; excluded: string[]; winner: string; loser: string; actions: string[] }> = {
+    '2022': { first: '2022-01-03', last: '2022-12-30', eligible: 93, excluded: ['ANSS', 'ATVI', 'EA', 'EXC', 'SGEN', 'SPLK', 'WBA', 'XLNX'], winner: 'PDD', loser: 'LCID', actions: ['EXC'] },
+    '2023': { first: '2023-01-03', last: '2023-12-29', eligible: 96, excluded: ['ANSS', 'ATVI', 'EA', 'SGEN', 'WBA'], winner: 'NVDA', loser: 'JD', actions: [] },
+    '2024': { first: '2024-01-02', last: '2024-12-31', eligible: 96, excluded: ['ANSS', 'EA', 'ILMN', 'SPLK', 'WBA'], winner: 'NVDA', loser: 'MRNA', actions: ['ILMN'] },
+    '2025': { first: '2025-01-02', last: '2025-12-31', eligible: 98, excluded: ['ANSS', 'EA', 'HON'], winner: 'MU', loser: 'TTD', actions: ['HON'] },
+  };
+  for (const [year, want] of Object.entries(expected)) {
+    const result = annual[year]?.US;
+    assert.ok(result, year);
+    assert.equal(result.membership, 'approximate', year);
+    assert.equal(new URL(result.membershipSourceUrl).hostname, 'www.sec.gov', year);
+    assert.ok(result.membershipSourceUrls.length > 1 && result.membershipSourceUrls.every(isHttps), year);
+    assert.match(result.universe, /2017-09-30/);
+    // Total-return basis is labelled exactly like the 2018-03+ Stooq months, with the owner's decision date and the annual run date.
+    assert.equal(result.priceBasis, 'total-return', year);
+    assert.match(result.priceMethod, /배당 재투자.*총수익 기준/s, year);
+    assert.match(result.priceDisclosure ?? '', /총수익 기준.*2026년 11월 28일.*2026년 12월 10일/s, year);
+    assert.match(result.priceDisclosure ?? '', /Nasdaq-100 편입·제외 발표/, year);
+    assert.match(result.priceDisclosure ?? '', /생존 종목/, year);
+    // Universe = reconstructed membership on the first trading day; exclusions reconcile with the eligible count.
+    assert.equal(result.universeCount, membersOn(want.first).size, year);
+    const excluded = Object.values(result.exclusions).reduce((sum, count) => sum + count, 0);
+    assert.equal(result.eligibleCount + excluded, result.universeCount, year);
+    assert.equal(result.excludedSymbols.length, excluded, year);
+    assert.deepEqual(result.excludedSymbols, want.excluded, year);
+    assert.equal(result.eligibleCount, want.eligible, year);
+    assert.ok(result.eligibleCount * 2 > result.universeCount && result.eligibleCount >= 90, year);
+    assert.equal(result.exclusions['분할 비율만으로 조정할 수 없는 기업행동'] ?? 0, want.actions.length, year);
+    assert.ok(want.actions.every((symbol) => result.excludedSymbols.includes(symbol)), year);
+    assert.equal((result.corporateActionSources ?? []).length, want.actions.length, year);
+    assert.ok((result.corporateActionSources ?? []).every(isHttps), year);
+    for (const equity of [result.winner, result.loser, ...result.tenbaggers]) {
+      assert.equal(equity.firstDate, want.first, `${year} ${equity.symbol}`);
+      assert.equal(equity.lastDate, want.last, `${year} ${equity.symbol}`);
+      assert.equal(equity.sourceUrl, 'https://stooq.com/db/h/', `${year} ${equity.symbol}`);
+      assert.ok(!result.excludedSymbols.includes(equity.symbol) && equity.name.length > 0, `${year} ${equity.symbol}`);
+    }
+    assert.equal(result.winner.symbol, want.winner, year);
+    assert.equal(result.loser.symbol, want.loser, year);
+    assert.ok(result.winner.returnPct > result.loser.returnPct, year);
+    assert.ok(result.tenbaggers.every(({ returnPct }) => returnPct >= 900), year);
+    assert.deepEqual(result.tenbaggers, [], year);
+  }
+  // Hand-checked against the archive CSVs: NVDA 14.2672 → 49.3788 (2023), PDD 56.1 → 81.55 (2022), MU 86.981 → 285.201 (2025).
+  assert.ok(Math.abs((annual['2023'].US?.winner.returnPct ?? 0) - 246.1001) < 0.001);
+  assert.ok(Math.abs((annual['2022'].US?.winner.returnPct ?? 0) - 45.3654) < 0.001);
+  assert.ok(Math.abs((annual['2025'].US?.winner.returnPct ?? 0) - 227.8888) < 0.001);
+  // 2022 crossed the FB → META ticker change; the series is read under the current symbol with a sourced mapping.
+  assert.ok(annual['2022'].US?.archiveTickers?.some(({ symbol, archiveSymbol }) => symbol === 'FB' && archiveSymbol === 'META'));
+  // 2015–2017 keep the dividend-excluded WIKI basis, and no other years were added.
+  assert.deepEqual(Object.keys(annual).sort(), ['2015', '2016', '2017', '2022', '2023', '2024', '2025']);
+  for (const year of ['2015', '2016', '2017']) assert.equal(annual[year].US?.priceBasis, undefined, year);
+});

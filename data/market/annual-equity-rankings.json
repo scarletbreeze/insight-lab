@@ -166,5 +166,343 @@
         "symbol": "VRTX"
       }
     }
+  },
+  "2022": {
+    "US": {
+      "archiveTickers": [
+        {
+          "archiveSymbol": "META",
+          "sourceUrl": "https://investor.atmeta.com/investor-news/press-release-details/2022/Meta-Platforms-Inc.-to-Change-Ticker-Symbol-to-META-on-June-9/default.aspx",
+          "symbol": "FB"
+        },
+        {
+          "archiveSymbol": "BKNG",
+          "sourceUrl": "https://ir.bookingholdings.com/news/news-details/2018/The-Priceline-Group-Inc--NASDAQ-PCLN-Announces-Name-Change-to-Booking-Holdings-Inc--02-21-2018/default.aspx",
+          "symbol": "PCLN"
+        }
+      ],
+      "corporateActionSources": [
+        "https://www.sec.gov/Archives/edgar/data/1109357/000110465922010604/tm224978d1_ex99-1.htm"
+      ],
+      "eligibleCount": 93,
+      "excludedSymbols": [
+        "ANSS",
+        "ATVI",
+        "EA",
+        "EXC",
+        "SGEN",
+        "SPLK",
+        "WBA",
+        "XLNX"
+      ],
+      "exclusions": {
+        "가격 아카이브의 거래일 범위 미충족": 7,
+        "분할 비율만으로 조정할 수 없는 기업행동": 1
+      },
+      "loser": {
+        "firstDate": "2022-01-03",
+        "lastDate": "2022-12-30",
+        "name": "Lucid Group, Inc.",
+        "returnPct": -83.31297336916687,
+        "sourceUrl": "https://stooq.com/db/h/",
+        "symbol": "LCID"
+      },
+      "membership": "approximate",
+      "membershipSourceUrl": "https://www.sec.gov/Archives/edgar/data/1067839/000119312518001208/d432220dn30b2.htm",
+      "membershipSourceUrls": [
+        "https://www.sec.gov/Archives/edgar/data/1067839/000119312518001208/d432220dn30b2.htm",
+        "https://ir.nasdaq.com/news-releases/news-release-details/align-technology-inc-join-nasdaq-100-index-beginning-october-23",
+        "https://ir.nasdaq.com/news-releases/news-release-details/annual-changes-nasdaq-100-index-6",
+        "https://indexes.nasdaqomx.com/docs/Whats%20New%20with%20the%20Nasdaq-100.pdf",
+        "https://investors.qvcgrp.com/news-media/press-releases/detail/14/liberty-interactive-and-gci-liberty-announce-completion-of",
+        "https://mondovisione.com/news/pepsico-inc-to-join-the-nasdaq-100-index-beginning-july-23-2018-2018717",
+        "https://mondovisione.com/news/nxp-semiconductors-nv-to-join-the-nasdaq-100-index-beginning-november-5-2018-20181027",
+        "https://mondovisione.com/news/xcel-energy-inc-to-join-the-nasdaq-100-index-beginning-november-19-2018-20181110",
+        "https://mondovisione.com/news/annual-changes-to-the-nasdaq-100-index-7-20181215",
+        "https://www.miaxglobal.com/sites/default/files/alert-files/CTRP_Symbol_Name___45919.pdf",
+        "https://newsroom.gendigital.com/Symantec-Completes-Sale-of-Enterprise-Security-Assets-to-Broadcom",
+        "https://mondovisione.com/media-and-resources/news/exelon-corporation-to-join-the-nasdaq-100-index-beginning-november-21-2019-20191119",
+        "https://mondovisione.com/news/annual-changes-to-the-nasdaq-100-index-8-20191214/",
+        "https://www.nasdaq.com/press-release/dexcom-inc.-to-join-the-nasdaq-100-index-beginning-april-20-2020-2020-04-10",
+        "https://www.nasdaq.com/press-release/zoom-video-communications-inc.-to-join-the-nasdaq-100-index-beginning-april-30-2020",
+        "https://www.nasdaq.com/press-release/docusign-inc.-to-join-the-nasdaq-100-index-beginning-june-22-2020-2020-06-12",
+        "https://www.nasdaq.com/press-release/moderna-inc.-to-join-the-nasdaq-100-index-beginning-july-20-2020-2020-07-13",
+        "https://www.nasdaq.com/press-release/pinduoduo-inc.-to-join-the-nasdaq-100-index-beginning-august-24-2020-2020-08-14",
+        "https://mondovisione.com/media-and-resources/news/keurig-dr-pepper-inc-to-join-the-nasdaq-100-index-beginning-october-19-2020-20201010/",
+        "https://www.nasdaq.com/press-release/annual-changes-to-the-nasdaq-100-index-2020-12-11",
+        "https://mondovisione.com/news/honeywell-international-inc-to-join-the-nasdaq-100-index-beginning-july-21-202-2021715",
+        "https://mondovisione.com/media-and-resources/news/crowdstrike-holdings-inc-to-join-the-nasdaq-100-index-beginning-august-26-202-2021824",
+        "https://mondovisione.com/news/annual-changes-to-the-nasdaq-100-index-10-20211211/"
+      ],
+      "priceBasis": "total-return",
+      "priceDisclosure": "Stooq 아카이브는 분할과 배당 재투자를 함께 반영한 조정 종가이며 현재 상장 종목만 담고 있습니다. 이 해의 수익률은 총수익 기준이라 배당을 제외한 2015~2017년의 가격 수익률과 기준이 다르고, 이후 상장폐지·합병된 종목은 '가격 아카이브의 거래일 범위 미충족'으로 제외되어 생존 종목 쪽으로 치우칠 수 있습니다. 운영자가 2026년 11월 28일 이 조건으로 수록하기로 결정했고, 연간 결과는 2026년 12월 10일 같은 조건으로 계산했습니다. 2017년 9월 말 보유 명세에 연초 첫 거래일까지의 Nasdaq-100 편입·제외 발표와 종목코드 변경을 반영한 근사 모집단이며, 연중 편입·제외는 반영하지 않고 연초 구성종목을 12월 마지막 거래일까지 추적했습니다. 변경일은 Wikipedia 자료를 정리한 GitHub의 Auto-Index-Constituents-Tracker에서 찾아 발표 원문·전재본과 대조했습니다.",
+      "priceMethod": "Stooq 일별 조정 종가(분할·배당 재투자 반영, 총수익 기준)로 계산 · 배당 제외 가격 수익률인 2015~2017년과 기준이 다름",
+      "tenbaggers": [],
+      "tickerChangeSources": [
+        "https://www.prnewswire.com/news-releases/meta-platforms-inc-to-change-ticker-symbol-to-meta-on-june-9-301558287.html"
+      ],
+      "universe": "PowerShares QQQ Trust 보유 주식 (2017-09-30) · 편입·종목코드 변경 반영",
+      "universeCount": 101,
+      "winner": {
+        "firstDate": "2022-01-03",
+        "lastDate": "2022-12-30",
+        "name": "Pinduoduo Inc.",
+        "returnPct": 45.36541889483066,
+        "sourceUrl": "https://stooq.com/db/h/",
+        "symbol": "PDD"
+      }
+    }
+  },
+  "2023": {
+    "US": {
+      "archiveTickers": [
+        {
+          "archiveSymbol": "BKNG",
+          "sourceUrl": "https://ir.bookingholdings.com/news/news-details/2018/The-Priceline-Group-Inc--NASDAQ-PCLN-Announces-Name-Change-to-Booking-Holdings-Inc--02-21-2018/default.aspx",
+          "symbol": "PCLN"
+        }
+      ],
+      "eligibleCount": 96,
+      "excludedSymbols": [
+        "ANSS",
+        "ATVI",
+        "EA",
+        "SGEN",
+        "WBA"
+      ],
+      "exclusions": {
+        "가격 아카이브의 거래일 범위 미충족": 5
+      },
+      "loser": {
+        "firstDate": "2023-01-03",
+        "lastDate": "2023-12-29",
+        "name": "JD.com, Inc. ADR",
+        "returnPct": -49.12460286037102,
+        "sourceUrl": "https://stooq.com/db/h/",
+        "symbol": "JD"
+      },
+      "membership": "approximate",
+      "membershipSourceUrl": "https://www.sec.gov/Archives/edgar/data/1067839/000119312518001208/d432220dn30b2.htm",
+      "membershipSourceUrls": [
+        "https://www.sec.gov/Archives/edgar/data/1067839/000119312518001208/d432220dn30b2.htm",
+        "https://ir.nasdaq.com/news-releases/news-release-details/align-technology-inc-join-nasdaq-100-index-beginning-october-23",
+        "https://ir.nasdaq.com/news-releases/news-release-details/annual-changes-nasdaq-100-index-6",
+        "https://indexes.nasdaqomx.com/docs/Whats%20New%20with%20the%20Nasdaq-100.pdf",
+        "https://investors.qvcgrp.com/news-media/press-releases/detail/14/liberty-interactive-and-gci-liberty-announce-completion-of",
+        "https://mondovisione.com/news/pepsico-inc-to-join-the-nasdaq-100-index-beginning-july-23-2018-2018717",
+        "https://mondovisione.com/news/nxp-semiconductors-nv-to-join-the-nasdaq-100-index-beginning-november-5-2018-20181027",
+        "https://mondovisione.com/news/xcel-energy-inc-to-join-the-nasdaq-100-index-beginning-november-19-2018-20181110",
+        "https://mondovisione.com/news/annual-changes-to-the-nasdaq-100-index-7-20181215",
+        "https://www.miaxglobal.com/sites/default/files/alert-files/CTRP_Symbol_Name___45919.pdf",
+        "https://newsroom.gendigital.com/Symantec-Completes-Sale-of-Enterprise-Security-Assets-to-Broadcom",
+        "https://mondovisione.com/media-and-resources/news/exelon-corporation-to-join-the-nasdaq-100-index-beginning-november-21-2019-20191119",
+        "https://mondovisione.com/news/annual-changes-to-the-nasdaq-100-index-8-20191214/",
+        "https://www.nasdaq.com/press-release/dexcom-inc.-to-join-the-nasdaq-100-index-beginning-april-20-2020-2020-04-10",
+        "https://www.nasdaq.com/press-release/zoom-video-communications-inc.-to-join-the-nasdaq-100-index-beginning-april-30-2020",
+        "https://www.nasdaq.com/press-release/docusign-inc.-to-join-the-nasdaq-100-index-beginning-june-22-2020-2020-06-12",
+        "https://www.nasdaq.com/press-release/moderna-inc.-to-join-the-nasdaq-100-index-beginning-july-20-2020-2020-07-13",
+        "https://www.nasdaq.com/press-release/pinduoduo-inc.-to-join-the-nasdaq-100-index-beginning-august-24-2020-2020-08-14",
+        "https://mondovisione.com/media-and-resources/news/keurig-dr-pepper-inc-to-join-the-nasdaq-100-index-beginning-october-19-2020-20201010/",
+        "https://www.nasdaq.com/press-release/annual-changes-to-the-nasdaq-100-index-2020-12-11",
+        "https://mondovisione.com/news/honeywell-international-inc-to-join-the-nasdaq-100-index-beginning-july-21-202-2021715",
+        "https://mondovisione.com/media-and-resources/news/crowdstrike-holdings-inc-to-join-the-nasdaq-100-index-beginning-august-26-202-2021824",
+        "https://mondovisione.com/news/annual-changes-to-the-nasdaq-100-index-10-20211211/",
+        "https://www.nasdaq.com/press-release/old-dominion-freight-line-inc.-to-join-the-nasdaq-100-index-beginning-january-24-2022",
+        "https://finance.yahoo.com/news/constellation-energy-corp-joined-nasdaq-010000704.html",
+        "https://mondovisione.com/media-and-resources/news/astrazeneca-plc-adr-to-join-the-nasdaq-100-index-beginning-february-22-2022-2022211",
+        "https://www.prnewswire.com/news-releases/meta-platforms-inc-to-change-ticker-symbol-to-meta-on-june-9-301558287.html",
+        "https://mondovisione.com/news/enphase-energy-inc-to-join-the-nasdaq-100-index-beginning-november-21-2022-20221112",
+        "https://www.nasdaq.com/press-release/annual-changes-to-the-nasdaq-100-index-2022-12-09"
+      ],
+      "priceBasis": "total-return",
+      "priceDisclosure": "Stooq 아카이브는 분할과 배당 재투자를 함께 반영한 조정 종가이며 현재 상장 종목만 담고 있습니다. 이 해의 수익률은 총수익 기준이라 배당을 제외한 2015~2017년의 가격 수익률과 기준이 다르고, 이후 상장폐지·합병된 종목은 '가격 아카이브의 거래일 범위 미충족'으로 제외되어 생존 종목 쪽으로 치우칠 수 있습니다. 운영자가 2026년 11월 28일 이 조건으로 수록하기로 결정했고, 연간 결과는 2026년 12월 10일 같은 조건으로 계산했습니다. 2017년 9월 말 보유 명세에 연초 첫 거래일까지의 Nasdaq-100 편입·제외 발표와 종목코드 변경을 반영한 근사 모집단이며, 연중 편입·제외는 반영하지 않고 연초 구성종목을 12월 마지막 거래일까지 추적했습니다. 변경일은 Wikipedia 자료를 정리한 GitHub의 Auto-Index-Constituents-Tracker에서 찾아 발표 원문·전재본과 대조했습니다.",
+      "priceMethod": "Stooq 일별 조정 종가(분할·배당 재투자 반영, 총수익 기준)로 계산 · 배당 제외 가격 수익률인 2015~2017년과 기준이 다름",
+      "tenbaggers": [],
+      "universe": "PowerShares QQQ Trust 보유 주식 (2017-09-30) · 편입·종목코드 변경 반영",
+      "universeCount": 101,
+      "winner": {
+        "firstDate": "2023-01-03",
+        "lastDate": "2023-12-29",
+        "name": "NVIDIA Corp.",
+        "returnPct": 246.10014578894246,
+        "sourceUrl": "https://stooq.com/db/h/",
+        "symbol": "NVDA"
+      }
+    }
+  },
+  "2024": {
+    "US": {
+      "archiveTickers": [
+        {
+          "archiveSymbol": "BKNG",
+          "sourceUrl": "https://ir.bookingholdings.com/news/news-details/2018/The-Priceline-Group-Inc--NASDAQ-PCLN-Announces-Name-Change-to-Booking-Holdings-Inc--02-21-2018/default.aspx",
+          "symbol": "PCLN"
+        }
+      ],
+      "corporateActionSources": [
+        "https://www.illumina.com/company/news-center/press-releases/press-release-details.html?newsid=7881"
+      ],
+      "eligibleCount": 96,
+      "excludedSymbols": [
+        "ANSS",
+        "EA",
+        "ILMN",
+        "SPLK",
+        "WBA"
+      ],
+      "exclusions": {
+        "가격 아카이브의 거래일 범위 미충족": 4,
+        "분할 비율만으로 조정할 수 없는 기업행동": 1
+      },
+      "loser": {
+        "firstDate": "2024-01-02",
+        "lastDate": "2024-12-31",
+        "name": "Moderna, Inc.",
+        "returnPct": -63.04,
+        "sourceUrl": "https://stooq.com/db/h/",
+        "symbol": "MRNA"
+      },
+      "membership": "approximate",
+      "membershipSourceUrl": "https://www.sec.gov/Archives/edgar/data/1067839/000119312518001208/d432220dn30b2.htm",
+      "membershipSourceUrls": [
+        "https://www.sec.gov/Archives/edgar/data/1067839/000119312518001208/d432220dn30b2.htm",
+        "https://ir.nasdaq.com/news-releases/news-release-details/align-technology-inc-join-nasdaq-100-index-beginning-october-23",
+        "https://ir.nasdaq.com/news-releases/news-release-details/annual-changes-nasdaq-100-index-6",
+        "https://indexes.nasdaqomx.com/docs/Whats%20New%20with%20the%20Nasdaq-100.pdf",
+        "https://investors.qvcgrp.com/news-media/press-releases/detail/14/liberty-interactive-and-gci-liberty-announce-completion-of",
+        "https://mondovisione.com/news/pepsico-inc-to-join-the-nasdaq-100-index-beginning-july-23-2018-2018717",
+        "https://mondovisione.com/news/nxp-semiconductors-nv-to-join-the-nasdaq-100-index-beginning-november-5-2018-20181027",
+        "https://mondovisione.com/news/xcel-energy-inc-to-join-the-nasdaq-100-index-beginning-november-19-2018-20181110",
+        "https://mondovisione.com/news/annual-changes-to-the-nasdaq-100-index-7-20181215",
+        "https://www.miaxglobal.com/sites/default/files/alert-files/CTRP_Symbol_Name___45919.pdf",
+        "https://newsroom.gendigital.com/Symantec-Completes-Sale-of-Enterprise-Security-Assets-to-Broadcom",
+        "https://mondovisione.com/media-and-resources/news/exelon-corporation-to-join-the-nasdaq-100-index-beginning-november-21-2019-20191119",
+        "https://mondovisione.com/news/annual-changes-to-the-nasdaq-100-index-8-20191214/",
+        "https://www.nasdaq.com/press-release/dexcom-inc.-to-join-the-nasdaq-100-index-beginning-april-20-2020-2020-04-10",
+        "https://www.nasdaq.com/press-release/zoom-video-communications-inc.-to-join-the-nasdaq-100-index-beginning-april-30-2020",
+        "https://www.nasdaq.com/press-release/docusign-inc.-to-join-the-nasdaq-100-index-beginning-june-22-2020-2020-06-12",
+        "https://www.nasdaq.com/press-release/moderna-inc.-to-join-the-nasdaq-100-index-beginning-july-20-2020-2020-07-13",
+        "https://www.nasdaq.com/press-release/pinduoduo-inc.-to-join-the-nasdaq-100-index-beginning-august-24-2020-2020-08-14",
+        "https://mondovisione.com/media-and-resources/news/keurig-dr-pepper-inc-to-join-the-nasdaq-100-index-beginning-october-19-2020-20201010/",
+        "https://www.nasdaq.com/press-release/annual-changes-to-the-nasdaq-100-index-2020-12-11",
+        "https://mondovisione.com/news/honeywell-international-inc-to-join-the-nasdaq-100-index-beginning-july-21-202-2021715",
+        "https://mondovisione.com/media-and-resources/news/crowdstrike-holdings-inc-to-join-the-nasdaq-100-index-beginning-august-26-202-2021824",
+        "https://mondovisione.com/news/annual-changes-to-the-nasdaq-100-index-10-20211211/",
+        "https://www.nasdaq.com/press-release/old-dominion-freight-line-inc.-to-join-the-nasdaq-100-index-beginning-january-24-2022",
+        "https://finance.yahoo.com/news/constellation-energy-corp-joined-nasdaq-010000704.html",
+        "https://mondovisione.com/media-and-resources/news/astrazeneca-plc-adr-to-join-the-nasdaq-100-index-beginning-february-22-2022-2022211",
+        "https://www.prnewswire.com/news-releases/meta-platforms-inc-to-change-ticker-symbol-to-meta-on-june-9-301558287.html",
+        "https://mondovisione.com/news/enphase-energy-inc-to-join-the-nasdaq-100-index-beginning-november-21-2022-20221112",
+        "https://www.nasdaq.com/press-release/annual-changes-to-the-nasdaq-100-index-2022-12-09",
+        "https://finance.yahoo.com/news/ge-healthcare-technologies-inc-join-000000473.html",
+        "https://mondovisione.com/news/onsemi-to-join-the-nasdaq-100-index-beginning-june-20-2023-2023610",
+        "https://mondovisione.com/news/the-trade-desk-inc-to-join-the-nasdaq-100-index-beginning-july-17th-2023-2023713",
+        "https://www.nasdaq.com/press-release/update:-annual-changes-to-the-nasdaq-100r-index-2023-12-12",
+        "https://mondovisione.com/news/annual-changes-to-the-nasdaq-100-index-12-2023129/"
+      ],
+      "priceBasis": "total-return",
+      "priceDisclosure": "Stooq 아카이브는 분할과 배당 재투자를 함께 반영한 조정 종가이며 현재 상장 종목만 담고 있습니다. 이 해의 수익률은 총수익 기준이라 배당을 제외한 2015~2017년의 가격 수익률과 기준이 다르고, 이후 상장폐지·합병된 종목은 '가격 아카이브의 거래일 범위 미충족'으로 제외되어 생존 종목 쪽으로 치우칠 수 있습니다. 운영자가 2026년 11월 28일 이 조건으로 수록하기로 결정했고, 연간 결과는 2026년 12월 10일 같은 조건으로 계산했습니다. 2017년 9월 말 보유 명세에 연초 첫 거래일까지의 Nasdaq-100 편입·제외 발표와 종목코드 변경을 반영한 근사 모집단이며, 연중 편입·제외는 반영하지 않고 연초 구성종목을 12월 마지막 거래일까지 추적했습니다. 변경일은 Wikipedia 자료를 정리한 GitHub의 Auto-Index-Constituents-Tracker에서 찾아 발표 원문·전재본과 대조했습니다.",
+      "priceMethod": "Stooq 일별 조정 종가(분할·배당 재투자 반영, 총수익 기준)로 계산 · 배당 제외 가격 수익률인 2015~2017년과 기준이 다름",
+      "tenbaggers": [],
+      "universe": "PowerShares QQQ Trust 보유 주식 (2017-09-30) · 편입·종목코드 변경 반영",
+      "universeCount": 101,
+      "winner": {
+        "firstDate": "2024-01-02",
+        "lastDate": "2024-12-31",
+        "name": "NVIDIA Corp.",
+        "returnPct": 178.87584350255784,
+        "sourceUrl": "https://stooq.com/db/h/",
+        "symbol": "NVDA"
+      }
+    }
+  },
+  "2025": {
+    "US": {
+      "archiveTickers": [
+        {
+          "archiveSymbol": "BKNG",
+          "sourceUrl": "https://ir.bookingholdings.com/news/news-details/2018/The-Priceline-Group-Inc--NASDAQ-PCLN-Announces-Name-Change-to-Booking-Holdings-Inc--02-21-2018/default.aspx",
+          "symbol": "PCLN"
+        }
+      ],
+      "corporateActionSources": [
+        "https://www.honeywell.com/us/en/news/press-releases/2025/10/honeywell-completes-spin-off-of-solstice-advanced-materials"
+      ],
+      "eligibleCount": 98,
+      "excludedSymbols": [
+        "ANSS",
+        "EA",
+        "HON"
+      ],
+      "exclusions": {
+        "가격 아카이브의 거래일 범위 미충족": 2,
+        "분할 비율만으로 조정할 수 없는 기업행동": 1
+      },
+      "loser": {
+        "firstDate": "2025-01-02",
+        "lastDate": "2025-12-31",
+        "name": "The Trade Desk, Inc.",
+        "returnPct": -67.75673150428948,
+        "sourceUrl": "https://stooq.com/db/h/",
+        "symbol": "TTD"
+      },
+      "membership": "approximate",
+      "membershipSourceUrl": "https://www.sec.gov/Archives/edgar/data/1067839/000119312518001208/d432220dn30b2.htm",
+      "membershipSourceUrls": [
+        "https://www.sec.gov/Archives/edgar/data/1067839/000119312518001208/d432220dn30b2.htm",
+        "https://ir.nasdaq.com/news-releases/news-release-details/align-technology-inc-join-nasdaq-100-index-beginning-october-23",
+        "https://ir.nasdaq.com/news-releases/news-release-details/annual-changes-nasdaq-100-index-6",
+        "https://indexes.nasdaqomx.com/docs/Whats%20New%20with%20the%20Nasdaq-100.pdf",
+        "https://investors.qvcgrp.com/news-media/press-releases/detail/14/liberty-interactive-and-gci-liberty-announce-completion-of",
+        "https://mondovisione.com/news/pepsico-inc-to-join-the-nasdaq-100-index-beginning-july-23-2018-2018717",
+        "https://mondovisione.com/news/nxp-semiconductors-nv-to-join-the-nasdaq-100-index-beginning-november-5-2018-20181027",
+        "https://mondovisione.com/news/xcel-energy-inc-to-join-the-nasdaq-100-index-beginning-november-19-2018-20181110",
+        "https://mondovisione.com/news/annual-changes-to-the-nasdaq-100-index-7-20181215",
+        "https://www.miaxglobal.com/sites/default/files/alert-files/CTRP_Symbol_Name___45919.pdf",
+        "https://newsroom.gendigital.com/Symantec-Completes-Sale-of-Enterprise-Security-Assets-to-Broadcom",
+        "https://mondovisione.com/media-and-resources/news/exelon-corporation-to-join-the-nasdaq-100-index-beginning-november-21-2019-20191119",
+        "https://mondovisione.com/news/annual-changes-to-the-nasdaq-100-index-8-20191214/",
+        "https://www.nasdaq.com/press-release/dexcom-inc.-to-join-the-nasdaq-100-index-beginning-april-20-2020-2020-04-10",
+        "https://www.nasdaq.com/press-release/zoom-video-communications-inc.-to-join-the-nasdaq-100-index-beginning-april-30-2020",
+        "https://www.nasdaq.com/press-release/docusign-inc.-to-join-the-nasdaq-100-index-beginning-june-22-2020-2020-06-12",
+        "https://www.nasdaq.com/press-release/moderna-inc.-to-join-the-nasdaq-100-index-beginning-july-20-2020-2020-07-13",
+        "https://www.nasdaq.com/press-release/pinduoduo-inc.-to-join-the-nasdaq-100-index-beginning-august-24-2020-2020-08-14",
+        "https://mondovisione.com/media-and-resources/news/keurig-dr-pepper-inc-to-join-the-nasdaq-100-index-beginning-october-19-2020-20201010/",
+        "https://www.nasdaq.com/press-release/annual-changes-to-the-nasdaq-100-index-2020-12-11",
+        "https://mondovisione.com/news/honeywell-international-inc-to-join-the-nasdaq-100-index-beginning-july-21-202-2021715",
+        "https://mondovisione.com/media-and-resources/news/crowdstrike-holdings-inc-to-join-the-nasdaq-100-index-beginning-august-26-202-2021824",
+        "https://mondovisione.com/news/annual-changes-to-the-nasdaq-100-index-10-20211211/",
+        "https://www.nasdaq.com/press-release/old-dominion-freight-line-inc.-to-join-the-nasdaq-100-index-beginning-january-24-2022",
+        "https://finance.yahoo.com/news/constellation-energy-corp-joined-nasdaq-010000704.html",
+        "https://mondovisione.com/media-and-resources/news/astrazeneca-plc-adr-to-join-the-nasdaq-100-index-beginning-february-22-2022-2022211",
+        "https://www.prnewswire.com/news-releases/meta-platforms-inc-to-change-ticker-symbol-to-meta-on-june-9-301558287.html",
+        "https://mondovisione.com/news/enphase-energy-inc-to-join-the-nasdaq-100-index-beginning-november-21-2022-20221112",
+        "https://www.nasdaq.com/press-release/annual-changes-to-the-nasdaq-100-index-2022-12-09",
+        "https://finance.yahoo.com/news/ge-healthcare-technologies-inc-join-000000473.html",
+        "https://mondovisione.com/news/onsemi-to-join-the-nasdaq-100-index-beginning-june-20-2023-2023610",
+        "https://mondovisione.com/news/the-trade-desk-inc-to-join-the-nasdaq-100-index-beginning-july-17th-2023-2023713",
+        "https://www.nasdaq.com/press-release/update:-annual-changes-to-the-nasdaq-100r-index-2023-12-12",
+        "https://mondovisione.com/news/annual-changes-to-the-nasdaq-100-index-12-2023129/",
+        "https://mondovisione.com/news/linde-plc-to-join-the-nasdaq-100-index-beginning-march-18-2024-202439",
+        "https://mondovisione.com/news/arm-holdings-plc-to-join-the-nasdaq-100-index-beginning-june-24-2024-2024614",
+        "https://mondovisione.com/news/super-micro-computer-inc-to-join-the-nasdaq-100-index-beginning-july-22-2024-2024713",
+        "https://mondovisione.com/news/applovin-corporation-to-join-the-nasdaq-100-index-beginning-november-18-2024-2024119",
+        "https://www.nasdaq.com/press-release/annual-changes-nasdaq-100-indexr-2024-12-13"
+      ],
+      "priceBasis": "total-return",
+      "priceDisclosure": "Stooq 아카이브는 분할과 배당 재투자를 함께 반영한 조정 종가이며 현재 상장 종목만 담고 있습니다. 이 해의 수익률은 총수익 기준이라 배당을 제외한 2015~2017년의 가격 수익률과 기준이 다르고, 이후 상장폐지·합병된 종목은 '가격 아카이브의 거래일 범위 미충족'으로 제외되어 생존 종목 쪽으로 치우칠 수 있습니다. 운영자가 2026년 11월 28일 이 조건으로 수록하기로 결정했고, 연간 결과는 2026년 12월 10일 같은 조건으로 계산했습니다. 2017년 9월 말 보유 명세에 연초 첫 거래일까지의 Nasdaq-100 편입·제외 발표와 종목코드 변경을 반영한 근사 모집단이며, 연중 편입·제외는 반영하지 않고 연초 구성종목을 12월 마지막 거래일까지 추적했습니다. 변경일은 Wikipedia 자료를 정리한 GitHub의 Auto-Index-Constituents-Tracker에서 찾아 발표 원문·전재본과 대조했습니다.",
+      "priceMethod": "Stooq 일별 조정 종가(분할·배당 재투자 반영, 총수익 기준)로 계산 · 배당 제외 가격 수익률인 2015~2017년과 기준이 다름",
+      "tenbaggers": [],
+      "universe": "PowerShares QQQ Trust 보유 주식 (2017-09-30) · 편입·종목코드 변경 반영",
+      "universeCount": 101,
+      "winner": {
+        "firstDate": "2025-01-02",
+        "lastDate": "2025-12-31",
+        "name": "Micron Technology, Inc.",
+        "returnPct": 227.88884928892517,
+        "sourceUrl": "https://stooq.com/db/h/",
+        "symbol": "MU"
+      }
+    }
   }
 }

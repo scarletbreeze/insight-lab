@@ -1,5 +1,17 @@
 [
   {
+    "updatedAt": "2026-12-10T13:10:00+09:00",
+    "service": "market-time-capsule",
+    "title": "미국 QQQ 연간 Winner·Loser 2022~2025년 추가(Stooq 총수익 기준, 생존 종목 편향 공개) · 2022~2026년 연도 하이라이트를 5개씩으로 확장",
+    "route": "market-time-capsule/2023"
+  },
+  {
+    "updatedAt": "2026-12-10T13:10:00+09:00",
+    "service": "broker-atlas",
+    "title": "대신·KB·한국투자·하나·메리츠의 연간 부문 손익을 2022~2025년으로 확장하고 신한의 2022~2024년 구 부문 체계 표를 별도 수록",
+    "route": "broker-atlas/brokers/daishin"
+  },
+  {
     "updatedAt": "2026-12-10T11:40:00+09:00",
     "service": "voc-studio",
     "title": "공개 고객게시판 집계를 2026년 11월 30일까지 재수집해 11월을 완결 월로 반영(원글 48,326건·문의 44,764건, 11월 문의 447건)",

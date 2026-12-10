@@ -41,7 +41,7 @@ const sourceLinks = 16;
 ---
 <MarketLayout title="종목 순위 산정 방식과 수록 범위">
   <Fragment slot="intro">
-    <p>한국 순위는 KOSPI 200·KOSDAQ 150 근사 모집단의 원종가(수정주가 미반영, 배당 제외)로, 미국 QQQ·SPY 순위는 분할 조정 종가(배당 제외)로 계산합니다. 표에 ‘총수익’으로 표시한 QQQ {totalReturnMonths.length}개월({totalReturnMonths[0]}~{totalReturnMonths.at(-1)})만 Stooq의 분할·배당 재투자 반영 조정 종가를 쓰므로 다른 달의 가격 수익률과 기준이 다릅니다.</p>
+    <p>한국 순위는 KOSPI 200·KOSDAQ 150 근사 모집단의 원종가(수정주가 미반영, 배당 제외)로, 미국 QQQ·SPY 순위는 분할 조정 종가(배당 제외)로 계산합니다. 표에 ‘총수익’으로 표시한 QQQ {totalReturnMonths.length}개월({totalReturnMonths[0]}~{totalReturnMonths.at(-1)})과 QQQ 연간 결과 2022~2025년만 Stooq의 분할·배당 재투자 반영 조정 종가를 쓰므로 다른 달·연도의 가격 수익률과 기준이 다릅니다.</p>
   </Fragment>
   <MarketToc items={[['수록 월', 'months'], ['월별 수익률 산정', 'method'], ['검증 자료와 원자료', 'verification']]} />
   <section class="lab-block" id="months">

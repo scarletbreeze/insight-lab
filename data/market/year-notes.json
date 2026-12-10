@@ -774,12 +774,36 @@
     "sourceName": "미 연준 FOMC 회의 기록",
     "highlights": [
       {
+        "label": "Surprise",
+        "title": "러시아 주요 금융기관 제재",
+        "summary": "미국 재무부는 러시아 최대 은행 두 곳과 약 90개 금융기관 자회사를 포함한 제재를 발표했습니다.",
+        "sourceUrl": "https://home.treasury.gov/news/press-releases/jy0608",
+        "sourceName": "미국 재무부 보도자료",
+        "month": "02"
+      },
+      {
         "label": "Theme",
         "title": "한국은행 기준금리 인상 폭 확대",
         "summary": "한국은행 금리 추이에서 이날 기준금리는 연 1.75%에서 2.25%로 바뀌었습니다.",
         "sourceUrl": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
         "sourceName": "한국은행 기준금리 추이",
         "month": "07"
+      },
+      {
+        "label": "Theme",
+        "title": "미국 반도체·과학법 제정",
+        "summary": "반도체 제조 지원을 담은 CHIPS and Science Act가 공법 117-167로 제정됐습니다.",
+        "sourceUrl": "https://www.govinfo.gov/app/details/PLAW-117publ167",
+        "sourceName": "GovInfo 공법 117-167",
+        "month": "08"
+      },
+      {
+        "label": "Surprise",
+        "title": "50조 원+α 유동성 지원 조치",
+        "summary": "금융위원회는 10월 23일 비상거시경제금융회의에서 발표한 50조 원+α 유동성 지원 조치의 추진현황을 점검했습니다.",
+        "sourceUrl": "https://www.fsc.go.kr/no010101/78804",
+        "sourceName": "금융위원회 보도자료",
+        "month": "10"
       },
       {
         "label": "Surprise",
@@ -799,11 +823,11 @@
     "highlights": [
       {
         "label": "Theme",
-        "title": "미국 연방기금금리 목표 범위 상향",
-        "summary": "미 연준 공개시장운영 표에 기록된 목표 수준은 5.25~5.50%입니다. 변경 폭은 25bp 인상입니다.",
-        "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm#2023",
-        "sourceName": "미 연준 공개시장운영 금리 변경표",
-        "month": "07"
+        "title": "한국은행 기준금리 3.50%로 인상",
+        "summary": "한국은행 금리 추이에서 이날 기준금리는 연 3.25%에서 3.50%로 바뀌었습니다.",
+        "sourceUrl": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
+        "sourceName": "한국은행 기준금리 추이",
+        "month": "01"
       },
       {
         "label": "Surprise",
@@ -812,6 +836,30 @@
         "sourceUrl": "https://www.fdic.gov/news/speeches/2023/spmar2923.html",
         "sourceName": "FDIC 의회 증언",
         "month": "03"
+      },
+      {
+        "label": "Theme",
+        "title": "미국 재정책임법 제정",
+        "summary": "연방 부채한도 조정을 담은 재정책임법이 공법 118-5로 제정됐습니다.",
+        "sourceUrl": "https://www.govinfo.gov/app/details/PLAW-118publ5",
+        "sourceName": "GovInfo 공법 118-5",
+        "month": "06"
+      },
+      {
+        "label": "Theme",
+        "title": "미국 연방기금금리 목표 범위 상향",
+        "summary": "미 연준 공개시장운영 표에 기록된 목표 수준은 5.25~5.50%입니다. 변경 폭은 25bp 인상입니다.",
+        "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm#2023",
+        "sourceName": "미 연준 공개시장운영 금리 변경표",
+        "month": "07"
+      },
+      {
+        "label": "Surprise",
+        "title": "국내 증시 공매도 전면 금지 의결",
+        "summary": "금융위원회는 임시회의에서 11월 6일부터 2024년 상반기까지 국내 증시 전 종목의 공매도를 금지하기로 의결했습니다.",
+        "sourceUrl": "https://www.fsc.go.kr/no010101/81013",
+        "sourceName": "금융위원회 보도자료",
+        "month": "11"
       }
     ]
   },
@@ -830,6 +878,30 @@
         "month": "01"
       },
       {
+        "label": "Theme",
+        "title": "기업 밸류업 지원방안 발표",
+        "summary": "금융위원회는 상장기업의 기업가치 제고 계획 수립·공시 지원 등을 담은 기업 밸류업 지원방안을 발표했습니다.",
+        "sourceUrl": "https://www.fsc.go.kr/no010101/81780",
+        "sourceName": "금융위원회 보도자료",
+        "month": "02"
+      },
+      {
+        "label": "Surprise",
+        "title": "일본은행 마이너스 금리 정책 종료",
+        "summary": "일본은행은 무담보 익일물 콜금리를 0~0.1% 수준으로 유도하기로 하고 수익률곡선 관리 체계를 끝냈습니다.",
+        "sourceUrl": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2024/k240319a.pdf",
+        "sourceName": "일본은행 금융정책결정회합 결정문",
+        "month": "03"
+      },
+      {
+        "label": "Theme",
+        "title": "한국은행 기준금리 3.25%로 인하",
+        "summary": "한국은행 금리 추이에서 이날 기준금리는 연 3.50%에서 3.25%로 바뀌었습니다.",
+        "sourceUrl": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
+        "sourceName": "한국은행 기준금리 추이",
+        "month": "10"
+      },
+      {
         "label": "Surprise",
         "title": "금융·외환시장 안정 조치를 발표한 한국은행",
         "summary": "한국은행은 금융시장과 외환시장 안정에 필요한 유동성 공급과 시장 대응 조치를 발표했습니다.",
@@ -846,12 +918,36 @@
     "sourceName": "금융위원회 공매도 전면 재개 발표",
     "highlights": [
       {
+        "label": "Surprise",
+        "title": "DeepSeek 추론 모델 R1 공개",
+        "summary": "DeepSeek은 추론 모델 R1과 일부 증류 모델을 공개했습니다.",
+        "sourceUrl": "https://deepseek.com/en/news/deepseek-r1/",
+        "sourceName": "DeepSeek R1 발표",
+        "month": "01"
+      },
+      {
         "label": "Theme",
         "title": "복수 거래소 체제",
         "summary": "넥스트레이드가 3월 4일 국내 최초의 대체거래소로 출범했습니다.",
         "sourceUrl": "https://www.fsc.go.kr/no040101?cnId=2628",
         "sourceName": "금융위원회 대체거래소 출범 안내",
         "month": "03"
+      },
+      {
+        "label": "Surprise",
+        "title": "미국 상호관세 행정명령",
+        "summary": "미국 대통령은 기본 관세와 교역 상대국별 세율을 제시한 행정명령에 서명했습니다.",
+        "sourceUrl": "https://www.govinfo.gov/content/pkg/FR-2025-04-07/html/2025-06063.htm",
+        "sourceName": "미국 연방관보 행정명령 14257호",
+        "month": "04"
+      },
+      {
+        "label": "Theme",
+        "title": "주주 충실의무를 명시한 상법 개정",
+        "summary": "개정 상법 제382조의3은 이사의 충실의무 적용 대상을 회사와 주주로 명시했습니다.",
+        "sourceUrl": "https://www.law.go.kr/LSW/lsSideInfoP.do?docCls=jo&joBrNo=03&joNo=0382&lsiSeq=272919&urlMode=lsScJoRltInfoR",
+        "sourceName": "국가법령정보센터 개정 상법 제382조의3",
+        "month": "07"
       },
       {
         "label": "Surprise",
@@ -864,11 +960,35 @@
     ]
   },
   "2026": {
-    "summary": "한국은행은 7월과 8월에 기준금리를 각각 0.25%p 인상했고 10월에 3.00%를 유지했습니다.",
+    "summary": "한국은행은 7월과 8월에 기준금리를 각각 0.25%p 인상했고 10월에 3.00%를 유지한 뒤 11월 26일 3.25%로 인상했습니다.",
     "memo": "7월, 8월, 10월의 통화정책 결정일을 순서대로 놓고 원/달러 환율의 월말 관측값도 살펴보세요.",
-    "sourceUrl": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=11065823",
-    "sourceName": "한국은행 10월 통화정책방향",
+    "sourceUrl": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
+    "sourceName": "한국은행 기준금리 추이",
     "highlights": [
+      {
+        "label": "Theme",
+        "title": "NH투자증권 8조원 종투사 지정",
+        "summary": "금융위원회가 NH투자증권의 자기자본 8조원 이상 종합금융투자사업자 지정을 의결했습니다.",
+        "sourceUrl": "https://www.fsc.go.kr/no010101/86489",
+        "sourceName": "금융위원회 지정 발표",
+        "month": "03"
+      },
+      {
+        "label": "Surprise",
+        "title": "해외 브로커의 넥스트레이드 거래 지원",
+        "summary": "Interactive Brokers는 5월 한국거래소 거래 지원에 이어 6월 넥스트레이드 일부 종목 거래 지원을 발표했습니다.",
+        "sourceUrl": "https://investors.interactivebrokers.com/en/general/about/mediaRelations/7-1-26.php",
+        "sourceName": "Interactive Brokers 공개 자료",
+        "month": "06"
+      },
+      {
+        "label": "Surprise",
+        "title": "2023년 1월 이후 첫 한국은행 기준금리 인상",
+        "summary": "금융통화위원회는 기준금리를 2.50%에서 2.75%로 올렸습니다.",
+        "sourceUrl": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=11062942",
+        "sourceName": "한국은행 7월 통화정책방향",
+        "month": "07"
+      },
       {
         "label": "Theme",
         "title": "토큰증권 발행·유통 정책방향",
@@ -879,11 +999,11 @@
       },
       {
         "label": "Surprise",
-        "title": "2023년 1월 이후 첫 한국은행 기준금리 인상",
-        "summary": "금융통화위원회는 기준금리를 2.50%에서 2.75%로 올렸습니다.",
-        "sourceUrl": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?menuNo=200690&nttId=11062942",
-        "sourceName": "한국은행 7월 통화정책방향",
-        "month": "07"
+        "title": "단계별 시장안정조치 공개",
+        "summary": "관계기관은 시장안정펀드 가동 준비, 불법공매도 집중 감시와 신용융자·반대매매 동향 점검을 발표했습니다.",
+        "sourceUrl": "https://www.fsc.go.kr/no070300/88181",
+        "sourceName": "금융위원회 시장상황점검회의 자료",
+        "month": "11"
       }
     ]
   }
