@@ -1,17 +1,17 @@
 {
   "sourceUrl": "https://bbn.kiwoom.com/bbs/VBbsBoardBWCSZView",
   "start": "2022-01-01",
-  "end": "2026-11-25",
-  "pages": 1058,
+  "end": "2026-11-30",
+  "pages": 1062,
   "pageSize": 100,
   "oldestObserved": "2021-12-29",
-  "newestObserved": "2026-11-28",
+  "newestObserved": "2026-12-10",
   "stop": "reached-older-posts",
   "years": {
     "2022": {
-      "total": 8049,
+      "total": 8048,
       "categories": {
-        "문의": 7380,
+        "문의": 7379,
         "칭찬·불만": 235,
         "제안": 434
       }
@@ -33,25 +33,25 @@
       }
     },
     "2025": {
-      "total": 12383,
+      "total": 12370,
       "categories": {
-        "문의": 11355,
+        "문의": 11342,
         "칭찬·불만": 501,
         "제안": 527
       }
     },
     "2026": {
-      "total": 8998,
+      "total": 9058,
       "categories": {
-        "문의": 8307,
-        "칭찬·불만": 316,
-        "제안": 375
+        "제안": 381,
+        "문의": 8361,
+        "칭찬·불만": 316
       }
     }
   },
   "topicCounts": {
     "2022": {
-      "hts": 3757,
+      "hts": 3756,
       "auth": 311,
       "unclassified": 1130,
       "orders": 488,
@@ -93,7 +93,7 @@
       "fees": 130
     },
     "2025": {
-      "hts": 5233,
+      "hts": 5220,
       "unclassified": 2401,
       "transfer": 210,
       "auth": 266,
@@ -107,18 +107,18 @@
       "hours": 104
     },
     "2026": {
+      "hts": 3438,
+      "orders": 605,
+      "unclassified": 1558,
+      "credit": 120,
+      "fees": 116,
+      "hours": 137,
+      "ambiguous": 987,
+      "auth": 306,
+      "products": 332,
       "account": 340,
-      "hts": 3416,
-      "unclassified": 1548,
-      "ambiguous": 981,
-      "credit": 119,
-      "orders": 597,
-      "auth": 303,
       "transfer": 284,
-      "overseas": 138,
-      "products": 330,
-      "hours": 136,
-      "fees": 115
+      "overseas": 138
     }
   }
 }

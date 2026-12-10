@@ -1,6 +1,6 @@
 {
   "collectionStart": "2022-01-01",
-  "collectionEnd": "2026-11-25",
+  "collectionEnd": "2026-11-30",
   "observations": [
     {
       "noticeId": "general-8244",
@@ -72,7 +72,7 @@
       "before": 13,
       "after": 3,
       "beforeTotal": 280,
-      "afterTotal": 251
+      "afterTotal": 249
     },
     {
       "noticeId": "00002503",
@@ -80,8 +80,8 @@
       "topic": "credit",
       "before": 12,
       "after": 2,
-      "beforeTotal": 205,
-      "afterTotal": 230
+      "beforeTotal": 203,
+      "afterTotal": 229
     },
     {
       "noticeId": "general-9183",
@@ -117,7 +117,7 @@
       "before": 12,
       "after": 4,
       "beforeTotal": 277,
-      "afterTotal": 257
+      "afterTotal": 255
     },
     {
       "noticeId": "00002493",
@@ -161,7 +161,7 @@
       "topic": "auth",
       "before": 16,
       "after": 22,
-      "beforeTotal": 418,
+      "beforeTotal": 417,
       "afterTotal": 651
     },
     {
@@ -180,7 +180,25 @@
       "before": 1,
       "after": 7,
       "beforeTotal": 242,
-      "afterTotal": 280
+      "afterTotal": 279
+    },
+    {
+      "noticeId": "00002505",
+      "date": "2026-11-16",
+      "topic": "credit",
+      "before": 12,
+      "after": 6,
+      "beforeTotal": 196,
+      "afterTotal": 222
+    },
+    {
+      "noticeId": "00002506",
+      "date": "2026-11-16",
+      "topic": "credit",
+      "before": 12,
+      "after": 6,
+      "beforeTotal": 196,
+      "afterTotal": 222
     },
     {
       "noticeId": "kiwoogo-7948",
@@ -252,7 +270,7 @@
       "before": 10,
       "after": 5,
       "beforeTotal": 282,
-      "afterTotal": 252
+      "afterTotal": 250
     },
     {
       "noticeId": "00002487",
@@ -260,7 +278,7 @@
       "topic": "credit",
       "before": 6,
       "after": 1,
-      "beforeTotal": 247,
+      "beforeTotal": 246,
       "afterTotal": 240
     },
     {
@@ -278,7 +296,7 @@
       "topic": "products",
       "before": 10,
       "after": 6,
-      "beforeTotal": 257,
+      "beforeTotal": 255,
       "afterTotal": 255
     },
     {
@@ -296,8 +314,8 @@
       "topic": "hours",
       "before": 3,
       "after": 6,
-      "beforeTotal": 382,
-      "afterTotal": 382
+      "beforeTotal": 380,
+      "afterTotal": 380
     },
     {
       "noticeId": "00002461",
@@ -382,8 +400,6 @@
     "general-6478": "below-threshold",
     "general-6409": "unclassified-topic",
     "general-6269": "unclassified-topic",
-    "00002506": "incomplete-window",
-    "00002505": "incomplete-window",
     "00002500": "no-change",
     "00002498": "no-change",
     "00002499": "below-threshold",

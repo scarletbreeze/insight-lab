@@ -1,15 +1,15 @@
 {
   "sourceUrl": "https://bbn.kiwoom.com/bbs/VBbsNoticeNWWNZView",
   "start": "2022-01-01",
-  "end": "2026-11-25",
-  "pages": 222,
-  "oldestObserved": "2021-12-22",
+  "end": "2026-11-30",
+  "pages": 226,
+  "oldestObserved": "2021-12-10",
   "yearCounts": {
     "2022": 481,
     "2023": 666,
     "2024": 699,
     "2025": 730,
-    "2026": 738
+    "2026": 754
   },
   "notices": [
     {

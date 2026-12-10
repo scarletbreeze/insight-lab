@@ -1,6 +1,6 @@
 {
   "start": "2022-01-01",
-  "end": "2026-11-25",
+  "end": "2026-11-30",
   "months": {
     "2022-01": {
       "hts": 269,
@@ -75,7 +75,7 @@
       "overseas": 11
     },
     "2022-07": {
-      "hts": 322,
+      "hts": 321,
       "account": 14,
       "transfer": 13,
       "orders": 33,
@@ -530,7 +530,7 @@
       "fees": 7
     },
     "2025-09": {
-      "hts": 422,
+      "hts": 419,
       "auth": 18,
       "account": 8,
       "overseas": 14,
@@ -542,7 +542,7 @@
       "credit": 8
     },
     "2025-10": {
-      "hts": 380,
+      "hts": 376,
       "auth": 30,
       "orders": 58,
       "fees": 15,
@@ -554,7 +554,7 @@
       "overseas": 24
     },
     "2025-11": {
-      "hts": 376,
+      "hts": 373,
       "fees": 7,
       "overseas": 9,
       "auth": 33,
@@ -569,7 +569,7 @@
       "overseas": 12,
       "transfer": 16,
       "hours": 5,
-      "hts": 389,
+      "hts": 386,
       "fees": 13,
       "auth": 20,
       "orders": 53,
@@ -578,7 +578,7 @@
       "credit": 16
     },
     "2026-01": {
-      "hts": 488,
+      "hts": 487,
       "overseas": 23,
       "orders": 108,
       "account": 55,
@@ -663,7 +663,7 @@
     },
     "2026-08": {
       "account": 17,
-      "hts": 275,
+      "hts": 273,
       "overseas": 10,
       "hours": 8,
       "credit": 10,
@@ -686,7 +686,7 @@
       "fees": 4
     },
     "2026-10": {
-      "hts": 242,
+      "hts": 241,
       "products": 16,
       "transfer": 11,
       "orders": 37,
@@ -698,16 +698,16 @@
       "credit": 4
     },
     "2026-11": {
-      "hts": 160,
-      "orders": 36,
-      "hours": 6,
-      "auth": 16,
+      "hts": 186,
+      "orders": 44,
+      "hours": 7,
+      "auth": 19,
       "transfer": 5,
-      "fees": 6,
-      "credit": 17,
+      "fees": 7,
+      "credit": 18,
       "account": 6,
       "overseas": 12,
-      "products": 6
+      "products": 8
     }
   }
 }
