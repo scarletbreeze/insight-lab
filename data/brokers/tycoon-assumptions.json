@@ -1,0 +1,58 @@
+{
+  "dataType": "assumption",
+  "asOf": "2026-12-10",
+  "note": "교육용 게임 가정이다. 실제 증권사의 사업부별 자본수익률을 측정한 값이 아니며 공시 수치에서 추정한 값도 아니다.",
+  "unit": "백만원",
+  "defaultEquity": 1000000,
+  "rateBasis": "각 수익률은 비용·세금을 뺀 뒤의 순수익률로 가정한다. 가상 손익 = 배분 자본 × 가정 수익률이며 그 밖의 비용은 다시 빼지 않는다.",
+  "segments": [
+    {
+      "id": "brokerage",
+      "name": "위탁매매(Brokerage)",
+      "description": "주식·파생 거래를 중개하고 수수료와 신용공여 이자를 받는 업무.",
+      "rationale": "거래대금에 민감하다는 일반적 설명을 반영한 게임 가정. 호황에 가장 높고 침체에 크게 낮아지도록 임의로 정했다.",
+      "returns": { "boom": 0.14, "base": 0.09, "bust": 0.03 }
+    },
+    {
+      "id": "wm",
+      "name": "자산관리(WM)",
+      "description": "펀드·신탁·랩 등 금융상품 판매와 자산관리 서비스.",
+      "rationale": "잔고 기반 보수라 변동이 상대적으로 완만하다는 일반적 설명을 반영한 게임 가정.",
+      "returns": { "boom": 0.10, "base": 0.08, "bust": 0.05 }
+    },
+    {
+      "id": "ib",
+      "name": "기업금융(IB)",
+      "description": "인수·주선, 기업공개, 구조화금융, 자문 업무.",
+      "rationale": "딜 성사 여부와 자금시장 상황에 좌우된다는 일반적 설명을 반영한 게임 가정. 침체에는 0에 가깝다.",
+      "returns": { "boom": 0.12, "base": 0.08, "bust": 0.01 }
+    },
+    {
+      "id": "trading",
+      "name": "세일즈·트레이딩(S&T)",
+      "description": "자기자본 운용, 파생상품 운용과 기관 대상 세일즈.",
+      "rationale": "시장 방향에 따라 손실도 날 수 있다는 일반적 설명을 반영한 게임 가정. 침체 시나리오는 음수다.",
+      "returns": { "boom": 0.16, "base": 0.07, "bust": -0.04 }
+    },
+    {
+      "id": "overseas",
+      "name": "해외사업",
+      "description": "해외 법인·지점과 해외 투자 자산.",
+      "rationale": "환율과 현지 시장 변수가 더해져 변동이 크다는 일반적 설명을 반영한 게임 가정. 수익률 폭을 가장 넓게 잡았다.",
+      "returns": { "boom": 0.18, "base": 0.06, "bust": -0.06 }
+    },
+    {
+      "id": "it",
+      "name": "IT·플랫폼",
+      "description": "HTS·MTS 운영, 전산 투자와 디지털 플랫폼 개발.",
+      "rationale": "단독으로 수익을 내기보다 비용 중심지로 여겨진다는 일반적 설명을 반영한 게임 가정. 모든 시나리오에서 0 이하다.",
+      "returns": { "boom": 0.00, "base": -0.01, "bust": -0.02 }
+    }
+  ],
+  "scenarios": [
+    { "id": "boom", "name": "호황" },
+    { "id": "base", "name": "기준" },
+    { "id": "bust", "name": "침체" }
+  ],
+  "realDisclosureRoute": "broker-atlas/money-map"
+}

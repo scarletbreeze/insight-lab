@@ -5,3 +5,5 @@ dist/
 .DS_Store
 .local-research/
 __pycache__/
+artifacts/
+Hero_Lab_Development_Handoff_v1.0.md

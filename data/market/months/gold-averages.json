@@ -1,7 +1,7 @@
 {
   "sourceName": "World Bank Commodity Price Data (The Pink Sheet)",
   "sourceUrl": "https://www.worldbank.org/en/research/commodity-markets",
-  "edition": "Updated on November 03, 2026",
+  "edition": "Updated on December 02, 2026",
   "months": {
     "1990-01": 410.0,
     "1990-02": 417.0,
@@ -444,6 +444,7 @@
     "2026-07": 4073.0,
     "2026-08": 4411.0,
     "2026-09": 4319.0,
-    "2026-10": 4105.0
+    "2026-10": 4105.0,
+    "2026-11": 3821.0
   }
 }

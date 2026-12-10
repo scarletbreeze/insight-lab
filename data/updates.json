@@ -1,5 +1,35 @@
 [
   {
+    "updatedAt": "2026-12-10T10:30:00+09:00",
+    "service": "market-time-capsule",
+    "title": "그때 투자했다면 · 지수·금·달러에 투자했을 때의 원화 평가액과 연환산 수익률 계산기 추가(기본 최근 5년)",
+    "route": "market-time-capsule/time-machine"
+  },
+  {
+    "updatedAt": "2026-12-10T10:30:00+09:00",
+    "service": "broker-atlas",
+    "title": "경영 시뮬레이션 · 여섯 사업부에 자기자본을 배분해 가정 수익률로 가상 순이익과 ROE를 비교하는 교육용 화면 추가",
+    "route": "broker-atlas/tycoon"
+  },
+  {
+    "updatedAt": "2026-12-10T10:30:00+09:00",
+    "service": "market-time-capsule",
+    "title": "2026년 11월 국내·미국 지수 경계 종가, 원·달러·금리·WTI 월간 관측값과 금 월평균 추가",
+    "route": "market-time-capsule/2026/11"
+  },
+  {
+    "updatedAt": "2026-12-10T10:30:00+09:00",
+    "service": "ceo-lens",
+    "title": "11월 26일~12월 9일 주간 발행(시그널 5건) · 자본시장 대전환위원회 출범, 금융권 AX 추진방안, 증권사 3분기 실적 등 시그널 8건과 KB·한화 토큰증권 컨소시엄 추가",
+    "route": "ceo-lens"
+  },
+  {
+    "updatedAt": "2026-12-10T10:30:00+09:00",
+    "service": "hero-lab",
+    "title": "화면 분류·추천 조합이 Hero Lab의 자체 큐레이션임을 홈과 상세에 표시하고 영웅문4 플랫폼을 명시",
+    "route": "hero-lab"
+  },
+  {
     "updatedAt": "2026-11-28T21:53:29+09:00",
     "service": "market-time-capsule",
     "title": "QQQ 월간 Top 10에 2020년 1월~2026년 10월 82개월 추가 · 배당 반영 수익률과 계산에서 빠진 종목 표시",

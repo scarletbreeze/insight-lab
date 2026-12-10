@@ -9,9 +9,11 @@ const featured = workflows[0];
 const guideCount = Object.values(screenGuides).filter(({ image }) => image).length;
 const guideSearch = discover + '?' + new URLSearchParams({ guide: '공식 가이드 있음' });
 const featuredGuides = ['0130', '0150', '0600', '0700', '8284', '0606'].map(screenByNumber);
+const latestRetrieved = screens.flatMap(({ sources }) => sources.map(({ retrievedAt }) => retrievedAt)).sort().at(-1) ?? '';
 ---
 <HeroLayout title="Hero Lab">
   <p slot="intro">영웅문에서 무엇을 보고, 어떤 화면을 함께 쓰면 좋을까?</p>
+  <p slot="intro">화면번호·화면명·메뉴 경로는 영웅문4 공식 도움말 기준입니다. 목적·투자 스타일·난이도 분류, 추천 조합과 Hall of Fame은 Hero Lab의 자체 큐레이션이며 키움증권의 공식 추천이 아닙니다.</p>
   <form class="hero-finder" action={discover}>
     <label for="hero-home-search">영웅문에서 무엇을 하고 싶으세요?</label>
     <div><input type="search" name="q" id="hero-home-search" placeholder="예: 0780, 시황, 차트" /><button type="submit">화면 검색</button></div>
@@ -49,6 +51,6 @@ const featuredGuides = ['0130', '0150', '0600', '0700', '8284', '0606'].map(scre
   </section>
   <section class="hero-section">
     <h2>최근 업데이트</h2>
-    <p><time datetime="2026-11-26">2026.11.26</time> · <a href={discover}>상세 가이드 {screens.length}개</a> · <a href={sitePath('hero-lab/directory')}>영웅문4 공식 화면 색인</a></p>
+    <p><time datetime={latestRetrieved}>{latestRetrieved.replaceAll('-', '.')}</time> 공식 도움말 대조 · <a href={discover}>상세 가이드 {screens.length}개</a> · <a href={sitePath('hero-lab/directory')}>영웅문4 공식 화면 색인</a></p>
   </section>
 </HeroLayout>

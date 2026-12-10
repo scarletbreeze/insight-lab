@@ -1760,5 +1760,23 @@
     ],
     "firstSource": "https://invest.kiwoom.com/inv/resource/202610/UploadFile_20261002080254000030.pdf",
     "lastSource": "https://bbn.kiwoom.com/rfCC1729"
+  },
+  "2026-11": {
+    "firstDate": "2026-11-02",
+    "lastDate": "2026-11-30",
+    "first": [
+      7541.4,
+      25164.32
+    ],
+    "last": [
+      7344.73,
+      24479.21
+    ],
+    "firstSource": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-1122026-nid02112026/",
+    "lastSource": "https://portfolio-terminal.com/markets/stock-market-close/november-30-2026",
+    "sourceNote": {
+      "text": "11월 2일 Nasdaq Composite는 AP가 장 마감 직후 보도한 종가를 사용했습니다. Portfolio Terminal의 마감 페이지는 25,164.31, Nasdaq이 FRED에 제공한 값은 AP 보도값보다 0.04포인트 높습니다.",
+      "url": "https://fred.stlouisfed.org/graph/?id=NASDAQCOM&cosd=2026-11-02&coed=2026-11-02"
+    }
   }
 }

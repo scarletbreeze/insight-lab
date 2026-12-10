@@ -6255,6 +6255,14 @@
       "last": [5730.74, 724.38],
       "firstSource": "https://invest.kiwoom.com/inv/resource/202610/UploadFile_20261002080254000030.pdf",
       "lastSource": "https://invest.kiwoom.com/inv/resource/202611/UploadFile_20261102075607000982.pdf"
+    },
+    "2026-11": {
+      "firstDate": "2026-11-02",
+      "lastDate": "2026-11-30",
+      "first": [5859.08, 734.36],
+      "last": [5221.17, 736.55],
+      "firstSource": "https://kbmaeil.com/article/20261102500737",
+      "lastSource": "https://news.mtn.co.kr/article/2026113015415427885"
     }
   }
 }

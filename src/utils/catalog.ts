@@ -156,6 +156,18 @@ export const catalog: CatalogEntry[] = [
     service: 'ceo-lens', route: 'ceo-lens/briefs/' + brief.id, title: brief.title,
     summary: brief.oneLine, date: brief.lastUpdated, sourceUrls: brief.readings.map(({ url }) => url),
   })),
+  {
+    service: 'market-time-capsule', route: 'market-time-capsule/time-machine', title: '그때 투자했다면 · 지수·금·달러의 원화 평가액 계산',
+    summary: '시작 월과 종료 월, 투자금을 골라 KOSPI·KOSDAQ·S&P 500·Nasdaq Composite·금·달러 현금의 가상 평가액과 연환산 수익률을 비교합니다.',
+    keywords: ['타임머신', '투자금', '평가액', '환율', '수익률 계산기'], date: '2026-12-10',
+    sourceUrls: ['https://fred.stlouisfed.org/series/DEXKOUS', 'https://www.worldbank.org/en/research/commodity-markets'],
+  },
+  {
+    service: 'broker-atlas', route: 'broker-atlas/tycoon', title: '경영 시뮬레이션 · 사업부 자본 배분과 가상 ROE',
+    summary: '위탁매매·자산관리·IB·S&T·해외·IT에 자기자본을 배분하고 게임용 가정 수익률로 가상 순이익과 ROE를 계산하는 교육용 화면입니다.',
+    keywords: ['Broker Tycoon', '자본 배분', '시나리오', '호황 침체'], date: '2026-12-10',
+    sourceUrls: [],
+  },
   ...notes.map((note) => ({
     service: 'normalman-archive', route: 'normalman-archive/notes/' + encodeURIComponent(note.slug),
     title: note.title, summary: note.tags.join(' · '), date: note.date, sourceUrls: [note.sourceUrl],

@@ -1,0 +1,53 @@
+---
+import MarketLayout from '../../components/market/MarketLayout.astro';
+import TimeMachine from '../../components/market/TimeMachine';
+import snapshots from '../../../data/market/months/snapshots.json';
+import { sitePath } from '../../utils/paths';
+import { gold, isFredSourced, koreaMonthlyCloses, usFredMonthCount, usMonthlyCloses } from '../../utils/market';
+import { defaultPeriodFor, selectableMonths, type IndexMonth, type MarketTables } from '../../utils/time-machine';
+
+const trim = (row: NonNullable<(typeof koreaMonthlyCloses)[string]>, fred?: boolean): IndexMonth => ({
+  firstDate: row.firstDate, lastDate: row.lastDate, first: row.first, last: row.last,
+  firstSource: row.firstSource, lastSource: row.lastSource,
+  ...(row.secondIndexSource ? { secondIndexSource: row.secondIndexSource } : {}), ...(fred ? { fred } : {}),
+});
+const fxSeries = snapshots.months as Record<string, { DEXKOUS?: { firstDate: string; lastDate: string; first: number | null; last: number | null } } | undefined>;
+const tables: MarketTables = {
+  korea: Object.fromEntries(Object.entries(koreaMonthlyCloses).flatMap(([month, row]) => row ? [[month, trim(row)]] : [])),
+  us: Object.fromEntries(Object.entries(usMonthlyCloses).flatMap(([month, row]) => row ? [[month, trim(row, isFredSourced(row))]] : [])),
+  fx: Object.fromEntries(Object.entries(fxSeries).flatMap(([month, row]) => row?.DEXKOUS ? [[month, row.DEXKOUS]] : [])),
+  gold: gold.months,
+  fxSourceUrl: 'https://fred.stlouisfed.org/series/DEXKOUS',
+  goldSourceUrl: gold.sourceUrl,
+};
+const months = selectableMonths(tables);
+const defaultPeriod = defaultPeriodFor(tables);
+const usKeys = Object.keys(usMonthlyCloses).sort();
+const usContinuous = usKeys.filter((key) => key >= '2016-12');
+const usEarlier = usKeys.filter((key) => key < '2016-12');
+---
+<MarketLayout title="그때 투자했다면">
+  <p slot="intro">자산·두 달·투자금을 고르면 원화 평가액을 계산합니다. 기본값은 최근 5년({defaultPeriod.from} ~ {defaultPeriod.to}), 선택 범위는 {months[0]}~{months[months.length - 1]}입니다.</p>
+  <section class="lab-block">
+    <TimeMachine client:load {tables} {months} {defaultPeriod} usFrom={usContinuous[0]} base={sitePath('market-time-capsule')} />
+    <details class="lab-fold">
+      <summary>계산 규칙</summary>
+      <p>시작 값은 시작 월의 첫 거래일 종가, 종료 값은 종료 월의 마지막 거래일 종가입니다. 실제 적용한 날짜와 출처를 결과 표에 함께 표시합니다. 달러 자산은 같은 경계일의 원/달러 환율(FRED DEXKOUS, 연준 H.10)로 환산해 <code>평가액 = 투자금 × (종료 가격 ÷ 시작 가격) × (종료 환율 ÷ 시작 환율)</code>로 계산하고, 달러 현금은 환율 비율만 적용합니다. 연환산 수익률은 두 달이 걸치는 월수를 12로 나눈 연수로 계산합니다.</p>
+    </details>
+  </section>
+  <section class="lab-block">
+    <h2>계산 기준과 한계</h2>
+    <p>사실(수록 자료의 기준):</p>
+    <ul class="lab-list">
+      <li>지수는 배당을 포함하지 않는 가격지수이며, 배당·거래비용·세금·환전수수료를 반영하지 않습니다.</li>
+      <li>지수에는 직접 투자할 수 없습니다. 지수를 따르는 ETF의 실제 성과는 운용보수·추적오차·배당 처리 방식에 따라 이 계산과 다릅니다.</li>
+      <li>지수와 환율, 금 가격에는 수정주가나 분할 조정이 해당하지 않습니다. 개별 종목 수익률과 비교하지 마세요.</li>
+      <li>미국 지수는 {usKeys.length}개월만 수록합니다. {usContinuous[0]}부터 {usContinuous[usContinuous.length - 1]}까지는 빠진 달 없이 이어지고, 그 이전은 {usEarlier[0]?.slice(0, 4)}년 {usEarlier.length}개월만 있습니다. 수록하지 않은 달을 고르면 계산하지 않고 '자료 확인 중'으로 표시합니다.</li>
+      <li>미국 지수 {usFredMonthCount}개월은 당시 보도를 확보하지 못해 FRED 관측값을 출처로 하며, 그 달이 경계에 들어오면 결과 아래에 표시합니다. <a href={sitePath('market-time-capsule/methodology')}>방법론</a>에 출처 결정 기록이 있습니다.</li>
+      <li>금은 <a href={gold.sourceUrl}>{gold.sourceName}</a>의 월평균 가격(USD/트로이온스)입니다. 월초·월말 종가가 아니므로 지수와 날짜 기준이 다릅니다.</li>
+      <li>원/달러 환율은 <a href={tables.fxSourceUrl}>FRED DEXKOUS</a>(연준 H.10 정오 매입환율)의 해당 월 첫 관측값과 마지막 관측값입니다. 지수 거래일과 관측일이 하루 어긋날 수 있으며 표의 날짜로 확인할 수 있습니다.</li>
+      <li>각 자산의 시작·종료 값은 월별 출처 링크로 확인할 수 있습니다. 한국 지수는 증권사 보고서·KRX 자료와 언론 마감 보도, 미국 지수는 당시 보도 또는 FRED입니다.</li>
+    </ul>
+    <p>해석에 유의할 점: 두 달의 종가만 비교한 결과이므로 기간 중의 고점·저점이나 변동성은 보이지 않습니다. 시작 월을 어디에 두느냐에 따라 같은 자산의 배수가 크게 달라지므로, 한 기간의 결과를 자산의 일반적 우열로 읽지 마세요. 과거 가격 변화는 이후 수익을 보장하지 않습니다.</p>
+  </section>
+</MarketLayout>

@@ -1,0 +1,28 @@
+---
+import BrokerLayout from '../../components/broker/BrokerLayout.astro';
+import BrokerTycoon from '../../components/broker/BrokerTycoon';
+import { sitePath } from '../../utils/paths';
+---
+<BrokerLayout title="Broker Tycoon · 경영 시뮬레이션">
+  <p slot="intro">가상 증권사의 자기자본을 여섯 사업부에 나누어 보고, 게임용 가정 수익률로 가상 순이익과 ROE가 어떻게 달라지는지 체험합니다.</p>
+  <nav class="lab-toc" aria-label="이 페이지의 절">
+    <a href="#tycoon-inputs">자본 배분 입력</a>
+    <a href="#tycoon-result">가상 결과</a>
+    <a href="#tycoon-assumptions">게임 가정표</a>
+    <a href="#tycoon-real">실제 공시와 비교하기</a>
+  </nav>
+  <section class="lab-block">
+    <div class="lab-card" role="note">
+      <p><strong>이 화면은 교육용 시뮬레이션입니다. 사업부별 수익률은 게임용 가정이며 실제 증권사 공시에서 측정한 값이 아닙니다.</strong></p>
+      <p>총 자기자본, 배분 비율, 시나리오를 바꾸면 결과도 달라지지만 어느 값도 특정 회사의 실적이나 전망이 아닙니다. 실제 공시의 부문별 금액은 아래 "실제 공시와 비교하기"에서 연결한 수익 경로 지도에서 봅니다.</p>
+    </div>
+  </section>
+  <noscript><p class="lab-block">스크립트가 꺼져 있어 입력과 계산을 할 수 없습니다. 게임 가정표와 실제 공시 안내만 읽을 수 있습니다.</p></noscript>
+  <BrokerTycoon client:load />
+  <section class="lab-block" id="tycoon-real">
+    <h2>실제 공시와 비교하기</h2>
+    <p>이 시뮬레이션의 여섯 사업부와 "가정 수익률"은 교육용으로 단순화한 틀입니다. 실제 증권사는 회사마다 공시 부문의 이름과 범위가 다르고 부문 손익을 재는 지표도 다릅니다. 예를 들어 키움증권·NH투자증권은 부문별 영업이익, 미래에셋증권은 부문별 영업수익, 삼성증권은 부문별 세전이익을 공시합니다. 그래서 회사 사이의 부문 수치를 한 지표로 바꿔 비교하지 않으며, 이 화면에서도 실제 공시 금액을 불러오지 않습니다.</p>
+    <p>실제 공시 부문별 금액과 각사의 기준(연결·기간·지표)은 <a href={sitePath('broker-atlas/money-map')}>수익 경로 지도</a>에서 회사별로 보고, 지표 정의와 비교 범위는 <a href={sitePath('broker-atlas/methodology')}>방법론</a>에서 확인합니다. 사업부별 자본수익률은 공시에서 측정할 수 없는 값이므로 이 시뮬레이션의 결과를 실제 회사의 ROE와 나란히 놓지 않습니다.</p>
+  </section>
+  <a class="lab-top-link" href="#top">맨 위로 ↑</a>
+</BrokerLayout>
